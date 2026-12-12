@@ -31,8 +31,8 @@ footer { border-top:1px solid var(--rule); margin-top:3rem; padding-top:.8rem; f
 <a class="home" href="{{ '/' | relative_url }}">{{ site.title }}</a>
 <nav class="unit">
 {% if page.chapter_title or page.unit %}<a href="{{ page.dir | relative_url }}">篇の目次</a>{% endif %}
-{% if page.unit and page.lang == nil and page.no_ja == nil %}<a href="{{ base | append: '.ja.html' }}">日本語訳</a>{% endif %}
-{% if page.lang %}<a href="{{ base | append: '.html' }}">原文・注</a>{% endif %}
+{% if page.unit and page.lang == nil and page.no_ja == nil %}<a href="{{ base | append: '.ja.html' }}">日本語訳</a><a href="{{ base | append: '.en.html' }}">English</a>{% endif %}
+{% if page.lang %}<a href="{{ base | append: '.html' }}">原文・注</a>{% if page.lang == "ja" %}<a href="{{ base | append: '.en.html' }}">English</a>{% else %}<a href="{{ base | append: '.ja.html' }}">日本語訳</a>{% endif %}{% endif %}
 <a href="https://github.com/medicalcloud/yakucho/blob/master/{{ page.path }}">GitHub</a>
 </nav>
 </header>

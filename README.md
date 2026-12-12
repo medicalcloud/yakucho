@@ -1,8 +1,8 @@
 # 薬徴（東大本）原文・現代語訳
 
-吉益東洞『薬徴』の原文を、薬ごとの小さな単位に分け、日本語訳と解説を付けて、人にも機械にも読みやすい形にしたもの。英訳はない。
+吉益東洞『薬徴』の原文を、薬ごとの小さな単位に分け、日本語訳と解説を付けて、人にも機械にも読みやすい形にしたもの。英訳もある。
 
-本文の全単位の原文と、校異・校訂、薬の章・自序・跋の日本語訳がそろっている。
+本文の全単位の原文と、校異・校訂、薬の章・自序・跋の日本語訳と英訳がそろっている。
 
 ## 構成
 
@@ -15,6 +15,7 @@
   index.md    単位の一覧
   NNN.md      原文（句読点つき）＋校異・校訂
   NNN.ja.md   日本語訳と解説
+  NNN.en.md   英訳：同じ内容の英語版
 ```
 
 - 単位の番号は、東大本の順に薬に振ったもの。当帰・芎藭は1単位である。
@@ -32,7 +33,7 @@
 | punctuated | 句読点の付け方。`rule` は下記の規則で付けたもの |
 | no_ja | 訳がない単位 |
 
-訳のファイル（`.ja.md`）の頭には `unit` `lang` `source`（対応する原文のファイル）を付けている。
+訳のファイル（`.ja.md` `.en.md`）の頭には `unit` `lang` `source`（対応する原文のファイル）を付けている。
 
 ### 原文の句読点
 
@@ -101,4 +102,4 @@
 
 ## English summary
 
-Structured edition of the *Yakucho* by Yoshimasu Todo, transcribed from the University of Tokyo copy, with Japanese translations and notes. No English translation. Classical text: public domain. New material: CC BY-SA 4.0. Translations are LLM-generated, unverified, and not medical advice.
+Structured edition of the *Yakucho* by Yoshimasu Todo, transcribed from the University of Tokyo copy, with Japanese and English translations and notes. Classical text: public domain. New material: CC BY-SA 4.0. Translations are LLM-generated, unverified, and not medical advice.
